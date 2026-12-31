@@ -1,6 +1,6 @@
 // WSPwn drives a WebSocket assessment end to end: it discovers the endpoints a
 // target really uses, fingerprints each one, runs the handshake-level security
-// checks (CSWSH, auth model, transport), and — on request — learns each
+// checks (CSWSH, auth model, transport), and - on request - learns each
 // endpoint's normal behaviour and fuzzes it adaptively, getting sharper as it
 // goes. Authorised testing only.
 package main
@@ -82,7 +82,7 @@ func main() {
 
 	targets, err := gatherTargets(*url, *listFile)
 	if err != nil || len(targets) == 0 {
-		fmt.Fprintln(os.Stderr, ui.Red("error:"), "no target — pass -u URL or -l file")
+		fmt.Fprintln(os.Stderr, ui.Red("error:"), "no target - pass -u URL or -l file")
 		flag.Usage()
 		os.Exit(2)
 	}
@@ -118,7 +118,7 @@ func main() {
 	for _, raw := range targets {
 		t, err := target.Parse(raw)
 		if err != nil {
-			fmt.Fprintln(os.Stderr, ui.Red("skip:"), raw, "—", err)
+			fmt.Fprintln(os.Stderr, ui.Red("skip:"), raw, "-", err)
 			continue
 		}
 		run := assess(ctx, t, cfg, kb)

@@ -1,5 +1,5 @@
 // Package fingerprint names the technology behind a WebSocket endpoint from the
-// cheap evidence we already have — the URL path, the negotiated subprotocol,
+// cheap evidence we already have - the URL path, the negotiated subprotocol,
 // the handshake headers, and whatever the server pushed on connect. Knowing it
 // is socket.io versus raw STOMP changes which messages make sense to send next,
 // so every later stage keys off this.

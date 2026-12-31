@@ -3,7 +3,7 @@
 // pulls out every ws:// / wss:// URL and socket path the code refers to, and
 // only then falls back to probing a curated list of conventional paths. The
 // endpoints an app names in its own bundle are the ones that are really wired
-// up — the probe list is the safety net, not the plan.
+// up - the probe list is the safety net, not the plan.
 package discover
 
 import (

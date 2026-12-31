@@ -1,7 +1,7 @@
 // Package jsonx gives the fuzzer structural awareness of JSON messages. Most
 // WebSocket traffic is JSON, and a smart fuzzer injects into one field at a
-// time — leaving the rest of the message valid so the server reaches the code
-// that parses the field under test — rather than corrupting the whole frame.
+// time - leaving the rest of the message valid so the server reaches the code
+// that parses the field under test - rather than corrupting the whole frame.
 // It also applies the structural sentinels (turn a scalar into an array, bump a
 // numeric id) that plain string substitution can't express.
 package jsonx

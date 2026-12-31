@@ -1,6 +1,6 @@
 // Package wsx wraps the WebSocket dialer so the rest of WSPwn can open a
 // connection and, win or lose, get back a structured record of what the
-// handshake actually did — the HTTP status, the negotiated subprotocol,
+// handshake actually did - the HTTP status, the negotiated subprotocol,
 // whether compression was agreed, and the server's response headers. The
 // security checks lean on that record far more than on the live socket.
 package wsx
@@ -51,7 +51,7 @@ func (o Opts) timeout() time.Duration {
 
 // Dial attempts the WebSocket upgrade. On success it returns a live *Conn and a
 // Handshake with Accepted true. On a handshake rejection it returns a nil conn,
-// a Handshake describing the rejection (status, headers), and a nil error —
+// a Handshake describing the rejection (status, headers), and a nil error - 
 // a rejection is data, not a failure. Only transport-level problems (DNS, TLS,
 // timeout) come back as a non-nil error.
 func Dial(ctx context.Context, rawurl string, o Opts) (*websocket.Conn, *Handshake, error) {
@@ -97,7 +97,7 @@ func Dial(ctx context.Context, rawurl string, o Opts) (*websocket.Conn, *Handsha
 	}
 	if err != nil {
 		// websocket.ErrBadHandshake means the server answered but declined the
-		// upgrade — that is a result we want to keep, not a transport error.
+		// upgrade - that is a result we want to keep, not a transport error.
 		if err == websocket.ErrBadHandshake {
 			hs.Err = fmt.Sprintf("handshake declined: %s", hs.StatusText)
 			return nil, hs, nil

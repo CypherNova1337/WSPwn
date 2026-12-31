@@ -56,7 +56,7 @@ func Console(r Run) {
 	}
 
 	if len(r.Findings) == 0 {
-		fmt.Printf("\n%s no findings.\n", ui.Dim("—"))
+		fmt.Printf("\n%s no findings.\n", ui.Dim("-"))
 		return
 	}
 

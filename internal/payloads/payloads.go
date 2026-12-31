@@ -1,7 +1,7 @@
 // Package payloads is WSPwn's injection vocabulary: families of attack strings
 // grouped by the class of bug they probe for, plus the encoders that carry them
-// past naive input filters. The fuzzer treats a family as a unit — it is what
-// the brain scores and reorders — so adding a new class of test is a matter of
+// past naive input filters. The fuzzer treats a family as a unit - it is what
+// the brain scores and reorders - so adding a new class of test is a matter of
 // adding a family here, nothing else.
 package payloads
 
