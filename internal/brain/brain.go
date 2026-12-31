@@ -1,6 +1,6 @@
 // Package brain is WSPwn's memory. It is what makes the tool get better the
 // longer it runs instead of firing the same list at every endpoint. Each time
-// the fuzzer sends a payload, the result — did it make the server flinch? —
+// the fuzzer sends a payload, the result - did it make the server flinch? - 
 // feeds back here, raising the standing of the injection family, the JSON field
 // name, and the encoding that worked, and quietly lowering the ones that never
 // do. The next choice of what to try is drawn from those running scores, so a
@@ -144,7 +144,7 @@ func (k *Knowledge) NoteFramework(name string) {
 
 // Rank orders the given option keys best-first by learned score. Unknown keys
 // get the optimistic prior, so a never-seen payload is tried ahead of a proven
-// dud but behind a proven winner — exploration without forgetting what works.
+// dud but behind a proven winner - exploration without forgetting what works.
 func (k *Knowledge) Rank(kind string, keys []string) []string {
 	k.mu.Lock()
 	defer k.mu.Unlock()

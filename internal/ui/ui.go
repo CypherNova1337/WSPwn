@@ -1,6 +1,6 @@
 // Package ui handles everything the operator sees while a run is in flight:
 // colour helpers that disable themselves when output isn't a terminal, and a
-// single live status line that keeps a run from being a silent wait — it shows
+// single live status line that keeps a run from being a silent wait - it shows
 // what WSPwn is doing right now, the way LFI-Machine's status line does.
 package ui
 

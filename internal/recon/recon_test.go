@@ -13,7 +13,7 @@ import (
 	"github.com/gorilla/websocket"
 )
 
-// cswshServer authenticates with a cookie and accepts any Origin — the exact
+// cswshServer authenticates with a cookie and accepts any Origin - the exact
 // shape of a CSWSH-vulnerable endpoint.
 func cswshServer() *httptest.Server {
 	up := websocket.Upgrader{CheckOrigin: func(*http.Request) bool { return true }}

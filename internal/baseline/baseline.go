@@ -4,7 +4,7 @@
 // the target answer a few harmless and a few deliberately-malformed messages,
 // learns the shape of "fine" and the shape of "you sent garbage", and judges
 // every later response against that. An anomaly is then a departure from what
-// the server itself established as normal — not a hardcoded error string.
+// the server itself established as normal - not a hardcoded error string.
 package baseline
 
 import (
@@ -124,7 +124,7 @@ func (p *Profile) Judge(resp string, marker string, rtt time.Duration, closed bo
 		a.ErrorLike = true
 	} else if p.ErrorToken == "" && containsAnyHint(resp) {
 		// Endpoint had no baseline error token but this response looks like an
-		// error — that itself is a change worth noting.
+		// error - that itself is a change worth noting.
 		a.ErrorLike = true
 		a.Note = "new-error"
 	}
